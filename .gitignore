@@ -1,0 +1,8 @@
+# Student-generated files
+*.pyc
+__pycache__/
+novatech-server/
+
+# OS
+.DS_Store
+Thumbs.db
