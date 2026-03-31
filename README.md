@@ -19,7 +19,7 @@ You have access to the server. Seven chapters. One server. No senior engineer. L
 **1. Clone this repo:**
 
 ```bash
-git clone <REPO_URL>
+git clone https://github.com/professordiogodev/operation-server-rescue
 cd operation-server-rescue
 ```
 
